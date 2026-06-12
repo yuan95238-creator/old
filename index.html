@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>老人共情游戏</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<h1>老人模式</h1>
+
+<div id="hud">
+
+时间：
+<span id="time">60</span>
+
+体力：
+<span id="energy">50</span>
+
+</div>
+
+<h2 id="sceneTitle"></h2>
+
+<div id="gameContainer">
+
+<div id="hintText"></div>
+
+<div id="overlayText"></div>
+
+<img id="sceneImage">
+
+<img
+id="keyImage"
+src="images/钥匙.png"
+style="display:none;"
+>
+
+<img
+id="grandma"
+src="images/老奶奶.png"
+style="display:none;"
+>
+<div id="controls">
+
+<button id="upBtn">↑</button>
+
+<button id="downBtn">↓</button>
+
+</div>
+
+<div id="hotspots"></div>
+
+</div>
+
+<div id="message"></div>
+
+<script src="js/player.js"></script>
+<script src="data/scenarios.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/game.js"></script>
+
+</body>
+
+</html>
